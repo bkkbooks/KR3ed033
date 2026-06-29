@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3ed033/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 急救仙方
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed033.xml
+hash: sha256:9753e8b60570b17d7eab9fd39d42def7312f61f7ca15b048d03261adecaf527c

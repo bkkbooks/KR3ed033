@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR3ed033/v1
+canonical_location: https://kanripo.org/bkk/KR3ed033/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 急救仙方
+  identifiers:
+    krp: KR3ed033
+  tags:
+    kr-categories: KR3ed
+    tls-dates: dat04350
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed033.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR3ed033_001.yaml
+    hash: sha256:9753e8b60570b17d7eab9fd39d42def7312f61f7ca15b048d03261adecaf527c
+table_of_contents: []
+hash: sha256:c1c10bb4cd34a1d32508571d1af267cbefe89a40f38435702787ba09d1267b00
